@@ -1,0 +1,60 @@
+:root {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color-scheme: dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #1a1a1a; /* Unificado con el fondo principal */
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #1a1a1a; /* Negro carbón puro */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+  color: #ffffff; /* Blanco puro para títulos */
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New', monospace;
+  background: #3a4046; /* Gris oscuro para bloques de código */
+  padding: 0.2rem 0.5rem;
+  border-radius: 4px;
+}
+
+a {
+  color: #ced4da; /* Gris aluminio para enlaces */
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+a:hover {
+  color: #ffffff; /* Blanco puro al pasar el cursor */
+}
+
+button {
+  background: #3a4046; /* Gris oscuro para botones */
+  border: 1px solid #4a4f54;
+  padding: 0.6em 1.2em;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+button:hover {
+  background: #4a4f54; /* Gris más claro al pasar el cursor */
+  border-color: #6c757d;
+}
+
+button:focus {
+  outline: 2px solid #6c757d; /* Outline accesible */
+  outline-offset: 2px;
+}
